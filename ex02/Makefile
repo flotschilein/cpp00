@@ -1,9 +1,9 @@
 CPP      := c++
 CPPFLAGS := -Wall -Wextra -Werror -std=c++17
 
-SRCS := main.cpp classes.cpp
+SRCS := test.cpp Account.cpp
 OBJS := $(SRCS:.cpp=.o)
-NAME := phonebookmanager
+NAME := tester
 
 all: $(NAME)
 
