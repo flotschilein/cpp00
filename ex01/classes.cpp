@@ -1,37 +1,42 @@
 #include "classes.hpp"
 
-const std::string contact::get_fname(){
+std::string contact::get_fname() const{
   return this->fname;
 }
-const std::string contact::get_lname(){
+std::string contact::get_lname() const{
   return this->lname;
 }
-const std::string contact::get_nick(){
+std::string contact::get_nick() const{
   return this->nick;
 }
-const std::string contact::get_number(){
+std::string contact::get_number() const{
   return this->number;
 }
-const std::string contact::get_secret(){
+std::string contact::get_secret() const{
   return this->secret;
 }
 
-const void contact::set_fname(std::string new_fname){
+void contact::set_fname(std::string new_fname){
   this->fname = new_fname;
 }
-
-const void contact::set_lname(std::string new_lname){
+void contact::set_lname(std::string new_lname){
   this->lname = new_lname;
 }
-
-const void contact::set_nick(std::string new_nick){
+void contact::set_nick(std::string new_nick){
   this->nick = new_nick;
 }
-
-const void contact::set_number(std::string new_number){
+void contact::set_number(std::string new_number){
   this->number = new_number;
 }
-
-const void contact::set_secret(std::string new_secret){
+void contact::set_secret(std::string new_secret){
   this->secret = new_secret;
+}
+void phonebook::add_contact(const contact& new_contact){
+  contacts[index % 8] = new_contact;
+  index++;
+}
+contact phonebook::get_contact(int i) const{
+  if (i < 0 || i >= 8)
+    return contact();
+  return contacts[i];
 }
