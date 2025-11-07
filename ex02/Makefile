@@ -1,7 +1,7 @@
 CPP      := c++
 CPPFLAGS := -Wall -Wextra -Werror -std=c++17
 
-SRCS := test.cpp Account.cpp
+SRCS := tests.cpp Account.cpp
 OBJS := $(SRCS:.cpp=.o)
 NAME := tester
 
