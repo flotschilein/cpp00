@@ -12,7 +12,7 @@ int main()
   {
     std::cout << "Enter command (ADD, SEARCH, EXIT): ";
     if (!std::getline(std::cin, line))
-      continue;
+      break;
     if (line == "EXIT")
       return 0;
     if (line == "ADD")
